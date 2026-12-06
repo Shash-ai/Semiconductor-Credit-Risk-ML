@@ -1,6 +1,6 @@
 {
   "phase": "13F",
-  "validated_at": "2026-12-05T11:02:12+00:00",
+  "validated_at": "2026-12-06T10:43:44+00:00",
   "deterministic_stress": {
     "stress_method_version": "SCI_DETERMINISTIC_STRESS_2026_V1",
     "reference_projects": 12,
