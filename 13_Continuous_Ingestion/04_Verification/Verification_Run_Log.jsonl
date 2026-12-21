@@ -115,3 +115,4 @@
 {"run_at": "2026-12-18T08:39:15+00:00", "phase": "13C", "status": "SUCCESS_NO_CANDIDATES", "candidates_seen": 0, "candidates_processed": 0, "manual_review_required": 0}
 {"run_at": "2026-12-19T08:22:03+00:00", "phase": "13C", "status": "SUCCESS_NO_CANDIDATES", "candidates_seen": 0, "candidates_processed": 0, "manual_review_required": 0}
 {"run_at": "2026-12-20T08:37:33+00:00", "phase": "13C", "status": "SUCCESS_NO_CANDIDATES", "candidates_seen": 0, "candidates_processed": 0, "manual_review_required": 0}
+{"run_at": "2026-12-21T09:27:09+00:00", "phase": "13C", "status": "SUCCESS_NO_CANDIDATES", "candidates_seen": 0, "candidates_processed": 0, "manual_review_required": 0}
