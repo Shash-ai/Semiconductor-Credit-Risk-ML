@@ -1,11 +1,11 @@
 {
   "phase": "13I",
   "audit_version": "SCI_PHASE13_LINEAGE_AUDIT_V1",
-  "generated_at": "2026-12-24T09:10:48+00:00",
+  "generated_at": "2026-12-25T09:21:57+00:00",
   "status": "PASS_WITH_WARNINGS",
   "execution": {
-    "git_sha": "7e1cb7755c0a2d415e93d7a3ac7cabc587f49e57",
-    "github_run_id": "51552540216",
+    "git_sha": "f940adf4145685b4769ad7022a79bd333db66a2e",
+    "github_run_id": "51762096979",
     "github_run_attempt": "1",
     "github_event_name": "schedule",
     "github_ref_name": "main"
@@ -79,7 +79,7 @@
     "new_project_evaluation_register": 0
   },
   "source_monitoring": {
-    "latest_discovery_run_at": "2026-12-24T09:10:43+00:00",
+    "latest_discovery_run_at": "2026-12-25T09:21:53+00:00",
     "latest_rss_sources": 1,
     "latest_rss_items_scanned": 0,
     "latest_new_candidates": 0,
